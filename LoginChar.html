@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RACOODE — Registro de Sesión</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="LoginStyle.Css">
+</head>
+<body>
+
+<div class="bg">
+  <div class="bg-orb"></div>
+  <div class="bg-orb"></div>
+  <div class="bg-orb"></div>
+</div>
+
+<canvas class="particles" id="particles"></canvas>
+
+<div class="wrapper">
+  <div class="card">
+
+    <a class="btn-back" href="#" title="Volver">&#8592;</a>
+
+    <div class="header">
+      <div class="logo-ring">🦝</div>
+      <h1 class="title">Registro<br>de Sesión</h1>
+    </div>
+
+    <div class="divider"></div>
+
+    <form id="regForm" novalidate>
+
+      <div class="field">
+        <label class="field-label">
+          <span class="dot"></span> Nombre de Usuario / Correo
+        </label>
+        <div class="input-wrap">
+          <span class="icon">✉️</span>
+          <input class="field-input" type="email" id="email" placeholder="tu@correo.com" autocomplete="email">
+        </div>
+        <div class="field-hint" id="email-hint"></div>
+      </div>
+
+      <div class="field">
+        <label class="field-label">
+          <span class="dot"></span> Contraseña
+        </label>
+        <div class="input-wrap">
+          <span class="icon">⋆˙⟡</span>
+          <input class="field-input" type="password" id="pass" placeholder="Mínimo 8 caracteres" autocomplete="new-password">
+          <button type="button" class="eye-btn" id="eye1" aria-label="Mostrar contraseña">👁</button>
+        </div>
+        <div class="field-hint" id="pass-hint"></div>
+      </div>
+
+      <div class="field">
+        <label class="field-label">
+          <span class="dot"></span> Verifica tu contraseña
+        </label>
+        <div class="input-wrap">
+          <span class="icon">⋆˙⟡</span>
+          <input class="field-input" type="password" id="pass2" placeholder="Repite tu contraseña" autocomplete="new-password">
+          <button type="button" class="eye-btn" id="eye2" aria-label="Mostrar contraseña">👁</button>
+        </div>
+        <div class="field-hint" id="pass2-hint"></div>
+      </div>
+
+      <div class="field">
+        <label class="field-label">
+          <span class="dot"></span> ¿Ya eres parte de una Institución CBTIS/CETIS?
+        </label>
+        <div class="input-wrap">
+          <span class="icon">⋆˙⟡</span>
+          <select class="field-input light-input" id="school-register" aria-describedby="school-register-hint">
+            <option value="">Selecciona una opción</option>
+            <option value="Programacion">Soy un Alumno de CBTIS</option>
+            <option value="Alimentos">Soy un Alumno de CETIS</option>
+            <option value="Mecanica">No soy Alumno de CBTIS/CETIS</option>
+          </select>
+        </div>
+        <div class="field-hint" id="school-register-hint"></div>
+      </div>
+
+      <div class="footer">
+        <p class="login-link">¿Ya tienes cuenta? <a href="#">Inicia sesión</a></p>
+        <button class="btn-continuar" type="submit">Continuar</button>
+      </div>
+
+    </form>
+  </div>
+</div>
+
+<script src="LoginIndex.Js"></script>
+</body>
+</html>
